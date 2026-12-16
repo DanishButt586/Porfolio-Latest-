@@ -39,24 +39,9 @@
 
 ## 📸 Preview
 
-<!-- TODO: Add screenshots in screenshots/ folder -->
+![Portfolio preview](./og-image.png)
 
-<table>
-  <tr>
-    <td align="center"><b>🌙 Dark Mode</b></td>
-    <td align="center"><b>☀️ Light Mode</b></td>
-  </tr>
-  <tr>
-    <td><img src="./screenshots/dark.png" alt="Portfolio — dark mode" width="100%"></td>
-    <td><img src="./screenshots/light.png" alt="Portfolio — light mode" width="100%"></td>
-  </tr>
-</table>
 
-<div align="center">
-  <b>📱 Mobile View</b><br><br>
-  <!-- TODO: Add screenshots/mobile.png -->
-  <img src="./screenshots/mobile.png" alt="Portfolio — mobile view" width="320">
-</div>
 
 ---
 
