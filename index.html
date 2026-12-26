@@ -677,6 +677,7 @@ details li{padding-top:.875rem;border-top:3px solid var(--line)}
 
 /* ---------- certificates ---------- */
 [data-c=google]{--bg:#e2ebfe;--on:#0f2358;--on-2:#33477c;--b:#1b3a8f;--bt:#fff}
+[data-c=act]{--bg:#cfe7e3;--on:#0d3437;--on-2:#2f5557;--b:#1b5257;--bt:#fff}
 [data-c=aspire]{--bg:#1d1757;--on:#fff;--on-2:#cdc9f0}
 [data-c=claude]{--bg:#dfe6cd;--on:#232d12;--on-2:#4a5631}
 [data-c=psdi]{--bg:#0f3a20;--on:#fff;--on-2:#c3dacb}
@@ -703,7 +704,7 @@ details li{padding-top:.875rem;border-top:3px solid var(--line)}
 #c-more .docs li:nth-child(2) img{aspect-ratio:544/370;object-fit:cover;object-position:0 0}
 /* a hand of papers at the top; each one jumps to its group */
 .fan{position:relative;width:min(100%,33rem);aspect-ratio:33/19;margin-inline:auto}
-.fan button{--r:calc((var(--i) - 2)*12deg);position:absolute;left:31%;bottom:22%;width:38%;padding:0;border:0;border-radius:8px;background:none;transform-origin:50% 270%;transform:rotate(var(--r));transition:transform .45s var(--ease)}
+.fan button{--r:calc((var(--i) - 2.5)*11.500deg);position:absolute;left:33.500%;bottom:24%;width:33%;padding:0;border:0;border-radius:8px;background:none;transform-origin:50% 310%;transform:rotate(var(--r));transition:transform .45s var(--ease)}
 .fan img{width:100%;aspect-ratio:480/345;object-fit:cover;object-position:50% 0;border-radius:8px;box-shadow:0 0 0 1px rgb(6 14 34/.12),0 18px 34px -18px rgb(6 14 34/.7)}
 .fan span{position:absolute;left:.5rem;top:.5rem;padding:.15rem .6rem;border-radius:99px;background:#0d1a2d;color:#fff;font-size:.8125rem;font-weight:660}
 .fan .r span{left:auto;right:.5rem}
@@ -1053,6 +1054,7 @@ a.way:hover .toy{scale:1.05}
 }
 @container (max-width:30rem){.remind .memo{left:3em;top:-3.1em;border-radius:1.2em 1.2em 1.2em .3em}.scene .brief{font-size:.92em}.sc{font-size:3.35cqw}.talk{width:86%}.brief{width:17.5em}.phone{height:16em;width:11.5em}.page{gap:.8em;padding:1.1em 1.3em}}
 @media (max-width:639px){.docs.two,.docs.three,.half-a .docs{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}}
+@media (max-width:639px){.fan span{left:.2rem;top:.3rem;padding:.1rem .4rem;font-size:.6875rem}.fan .r span{right:.2rem}}
 @media (max-width:639px){.top-panel .art{zoom:.95;height:12.5rem}}
 @media (max-width:359px){.map ul{width:41vw}.map button{padding-inline:.45rem;gap:.35rem;font-size:.8125rem}.art3{gap:1.25rem;padding-inline:1rem}.art3 b{font-size:.875rem}.mini u,.mini .b2,.mini .b3{display:none}.ck i{height:.7rem}.ck svg{width:.8rem}}
 @media (max-width:374px){.top-panel .art{zoom:.74;height:15rem}.few .art{zoom:.54;height:15rem}}
@@ -1698,13 +1700,14 @@ a.way:hover .toy{scale:1.05}
     <div class="intro shelf">
       <div>
         <h1 tabindex="-1">Certificates</h1>
-        <p class="lead">Courses, programmes and internships I’ve finished, grouped by who gave the certificate. Open one to read it in full. The ones from Google can be checked online.</p>
+        <p class="lead">Courses, programmes and internships I’ve finished, grouped by who gave the certificate. Open one to read it in full. The ones from Google and ACT AI can be checked online.</p>
       </div>
       <div class="fan only-js" role="group" aria-label="Jump to a group">
         <button type="button" data-to="c-more" style="--i:0"><img src="assets/img/certs/developershub-534.webp" width="534" height="360" alt=""><span>More</span></button>
-        <button type="button" class="r" data-to="c-psdi" style="--i:4"><img src="assets/img/certs/psdi-mern-535.webp" width="535" height="345" alt=""><span>PSDI</span></button>
+        <button type="button" class="r" data-to="c-psdi" style="--i:5"><img src="assets/img/certs/psdi-mern-535.webp" width="535" height="345" alt=""><span>PSDI</span></button>
         <button type="button" data-to="c-claude" style="--i:1"><img src="assets/img/certs/claude-code-101-534.webp" width="534" height="382" alt=""><span>Claude</span></button>
-        <button type="button" class="r" data-to="c-aspire" style="--i:3"><img src="assets/img/certs/aspire-760.webp" width="760" height="622" alt=""><span>Aspire</span></button>
+        <button type="button" class="r" data-to="c-aspire" style="--i:4"><img src="assets/img/certs/aspire-760.webp" width="760" height="622" alt=""><span>Aspire</span></button>
+        <button type="button" class="r" data-to="c-act" style="--i:3"><img src="assets/img/certs/act-ai-480.webp" width="480" height="339" alt=""><span>ACT AI</span></button>
         <button type="button" data-to="c-google" style="--i:2"><img src="assets/img/certs/google-ai-480.webp" width="480" height="371" alt=""><span>Google</span></button>
       </div>
     </div>
@@ -1749,6 +1752,18 @@ a.way:hover .toy{scale:1.05}
         </ul>
       </section>
 
+      <section class="issuer" id="c-act" data-c="act" aria-labelledby="h-act">
+        <div class="first">
+          <div class="about">
+            <h2 id="h-act" tabindex="-1">ACT AI, by AI SkillBridge</h2>
+            <p>A national AI training programme under the Prime Minister’s Youth Programme, run with the Higher Education Commission and NAVTTC. Eight weeks of live classes, a midterm, a final assessment and a project.</p>
+            <p class="fact">Finished in July 2026</p>
+            <div class="actions"><a class="btn" href="https://actai.aiskillbridge.pk/v/EUEMWGAUAYLGDPMA">Check it online</a></div>
+          </div>
+          <a class="doc" href="assets/img/certs/act-ai-1500.webp" data-w="1500" data-h="1060" data-who="AI SkillBridge" data-when="29 Jul 2026" data-check="https://actai.aiskillbridge.pk/v/EUEMWGAUAYLGDPMA"><img src="assets/img/certs/act-ai-960.webp" srcset="assets/img/certs/act-ai-480.webp 480w, assets/img/certs/act-ai-960.webp 960w, assets/img/certs/act-ai-1500.webp 1500w" sizes="(min-width:1000px) 620px, 90vw" width="1500" height="1060" loading="lazy" alt=""><span><b><span class="vh">Open the certificate for </span>ACT AI National AI Training Programme</b></span></a>
+        </div>
+      </section>
+
       <section class="issuer half-a" id="c-aspire" data-c="aspire" aria-labelledby="h-aspire">
         <div class="about"><h2 id="h-aspire" tabindex="-1">Aspire Institute</h2><p>A leadership programme with 40 hours of coursework.</p></div>
         <ul class="docs" role="list">
@@ -1774,7 +1789,7 @@ a.way:hover .toy{scale:1.05}
       </section>
 
       <section class="issuer" id="c-more" data-c="more" aria-labelledby="h-more">
-        <div class="about"><h2 id="h-more" tabindex="-1">Internships and more</h2><p>Two internships and a session on GitHub. I also finished ACT AI Agent Developer with AI SkillBridge in July 2026.</p></div>
+        <div class="about"><h2 id="h-more" tabindex="-1">Internships and more</h2><p>Two internships and a session on GitHub.</p></div>
         <ul class="docs three" role="list">
         <li><a class="doc" href="assets/img/certs/developershub-534.webp" data-w="534" data-h="360" data-who="DevelopersHub" data-when="April 2026"><img src="assets/img/certs/developershub-534.webp" width="534" height="360" loading="lazy" alt=""><span><b><span class="vh">Open the certificate for </span>Full Stack Development internship</b><small>DevelopersHub, six weeks to April 2026</small></span></a></li>
         <li><a class="doc" href="assets/img/certs/itsolera-544.webp" data-w="544" data-h="744" data-who="ITSOLERA" data-when="April 2026"><img src="assets/img/certs/itsolera-544.webp" width="544" height="744" loading="lazy" alt=""><span><b><span class="vh">Open the certificate for </span>Web Development internship</b><small>ITSOLERA, letter from April 2026</small></span></a></li>
@@ -2699,7 +2714,7 @@ a.way:hover .toy{scale:1.05}
       $('h2', box).textContent = $('b', a).lastChild.textContent; $('p', box).textContent = a.dataset.who + ', ' + a.dataset.when;
       pic.src = $('img', a).currentSrc || $('img', a).src; pic.alt = $('h2', box).textContent + ', certificate given to Danish Butt';
       big.onload = function () { if (n === at) pic.src = big.src; }; big.src = a.href;
-      var c = $('.v-bar .btn', box); if (!a.dataset.check && document.activeElement === c) $$('.v-go button', box)[1].focus(); c.hidden = !a.dataset.check; if (a.dataset.check) { c.href = a.dataset.check; c.textContent = a.dataset.check.indexOf('credly') > 0 ? 'Check it on Credly' : 'Check it on Coursera'; }
+      var c = $('.v-bar .btn', box); if (!a.dataset.check && document.activeElement === c) $$('.v-go button', box)[1].focus(); c.hidden = !a.dataset.check; if (a.dataset.check) { c.href = a.dataset.check; c.textContent = a.dataset.check.indexOf('credly') > 0 ? 'Check it on Credly' : a.dataset.check.indexOf('coursera') > 0 ? 'Check it on Coursera' : 'Check it online'; }
       if (box.open) size();
     }
     function close() {
