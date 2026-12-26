@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danish-butt.vercel.app/sitemap.xml
