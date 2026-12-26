@@ -27,7 +27,7 @@ Download the folder and open `index.html` in a browser.
 - **CV:** the "CV" button opens a page in the site (`<section id="cv">` in `index.html`). "Download PDF" there saves `Danish-Butt-CV.pdf`. They hold the same text, so change both, and keep the PDF's file name.
 - **Text:** each page is a `<section class="view">` with its own `id`. Search for the words you want to change.
 - **Colours, text sizes and spacing:** the first block of the styles. Each project has its own colours just below it.
-- **Theme:** a visitor's own choice is remembered. Until they choose, the page follows their device. To start everyone on the light theme, change `themeStart` from `'device'` to `'light'` near the top of the file.
+- **Theme:** everyone starts on the light theme. A visitor who presses the theme button keeps their own choice. To follow the visitor's device instead, change `themeStart` from `'light'` to `'device'` near the top of the file.
 - **The opening:** each time the site opens or is refreshed, the signature is written across the screen and moves to the header. A click, a scroll or Esc skips it, and people who ask for less motion never see it. To switch it off, change `openingOn` from `true` to `false` near the top of the file.
 - **A new certificate:** put a picture in `assets/img/certs`, then copy one `<li>` in `#certificates` and change its picture, size, name, date and link.
 - **A new project:** copy a card in `#projects` and a `<section class="view case">`, give both the same new `id`, and add that `id` to the `pages` list near the top. `data-w` is the card's width out of 12.

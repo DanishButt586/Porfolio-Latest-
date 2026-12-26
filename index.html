@@ -25,16 +25,16 @@
 <link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <script>
 /* Runs before anything is drawn: picks the theme and the page, so nothing flashes.
-   A visitor's own choice always wins. Until they choose, themeStart decides:
-   'device' follows their phone or computer, 'light' shows everyone the light theme. */
-var themeStart = 'device';
+   Everyone starts on the light theme, whatever their phone or computer uses. A visitor who presses
+   the theme button keeps their own choice. To follow the device instead, change 'light' to 'device'. */
+var themeStart = 'light';
 /* Every time the site opens, the signature is written across the screen and then moves to its corner.
    Change true to false to switch it off. */
 var openingOn = true;
 var pages = 'home projects experience certificates contact cv fairquiz digitaladaalat lifelink ecommerce nextechhub carestore number-plate-reader dataguard-ai surglog business-nexus inventory-manager chat-engine'.split(' ');
 (function (root) {
   var theme;
-  try { theme = localStorage.getItem('theme'); } catch (e) {}
+  try { theme = localStorage.getItem('theme-choice'); } catch (e) {}
   if (theme !== 'light' && theme !== 'dark') theme = themeStart === 'device' && matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light';
   root.dataset.theme = theme;
   root.classList.add('js');
@@ -74,9 +74,6 @@ var pages = 'home projects experience certificates contact cv fairquiz digitalad
   --paper:#0b1322;--tint:#141f33;--ink:#edf2fa;--soft:#a5b3c8;--line:#26344c;--field:#6d7d96;
   --link:#a9c4ff;--sig:#fff;--sheet:#15367f;color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme]){
-  --paper:#0b1322;--tint:#141f33;--ink:#edf2fa;--soft:#a5b3c8;--line:#26344c;--field:#6d7d96;--link:#a9c4ff;--sig:#fff;--sheet:#15367f;color-scheme:dark;
-}}
 /* each project brings its own colours: background, text, quieter text, button, button text */
 [data-p=fairquiz]{--bg:#d9e4fd;--on:#0f2358;--on-2:#33477c;--b:#1b3a8f;--bt:#fff}
 [data-p=digitaladaalat]{--bg:#0b3a24;--on:#fff;--on-2:#bfd8c9;--b:#fff;--bt:#0b3a24}
@@ -2395,14 +2392,14 @@ a.way:hover .toy{scale:1.05}
     themeButton.setAttribute('aria-label', t); themeButton.title = t;
     bar.content = getComputedStyle(root).getPropertyValue('--paper').trim();
   }
-  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  function saved() { try { return localStorage.getItem('theme-choice'); } catch (e) { return null; } }
   themeButton.hidden = false; label();
   themeButton.addEventListener('click', function () {
     var r = themeButton.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
     var far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
     var t = move('theme', function () {
       root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+      try { localStorage.setItem('theme-choice', root.dataset.theme); } catch (e) {}
       label();
     });
     t.ready.then(function () {
